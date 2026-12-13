@@ -1,0 +1,10 @@
+{
+  "description": "A modern CRM system designed for small law firms, offering interactive management of clients, cases, tasks, and employee data to enhance workflow efficiency.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
